@@ -220,3 +220,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TensorBoard logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+dl_project_env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
